@@ -24,35 +24,11 @@ jobs:
           mkdir -p assets/generated
           UA="Mozilla/5.0 (compatible; AhamedAAHA-profile-bot/1.0)"
 
-          # Trophy mirrors (try primary, then fallbacks)
-          TROPHY_OK=0
-          for url in \
-            "https://trophy.ryglcloud.net/?username=AhamedAAHA&theme=algolia&no-frame=true&column=7&margin-w=12&margin-h=12" \
-            "https://github-trophies.devomb.com/?username=AhamedAAHA&theme=algolia&no-frame=true&column=7&margin-w=12&margin-h=12" \
-            "https://trophy.benkou.dev/?username=AhamedAAHA&theme=algolia&no-frame=true&column=7&margin-w=12&margin-h=12"
-          do
-            if curl -fsSL -A "$UA" -o assets/generated/trophies.svg "$url"; then
-              TROPHY_OK=1
-              break
-            fi
-          done
-          if [ "$TROPHY_OK" -ne 1 ]; then
-            echo "All trophy mirrors failed" >&2
-            exit 1
-          fi
-
           curl -fsSL -A "$UA" -o assets/generated/activity-graph.svg \
             "https://github-readme-activity-graph.vercel.app/graph?username=AhamedAAHA&bg_color=061018&color=2dd4bf&line=38bdf8&point=fbbf24&area=true&hide_border=true&custom_title=Contribution%20Activity"
 
-          for repo in neuroloom Aria kagent Sentra-AI; do
-            curl -fsSL -A "$UA" -o "assets/generated/pin-${repo}.svg" \
-              "https://github-readme-stats.shion.dev/api/pin/?username=AhamedAAHA&repo=${repo}&theme=transparent&hide_border=true&bg_color=061018&title_color=2dd4bf&icon_color=38bdf8&text_color=cbd5e1"
-          done
-
-          # Basic sanity: files must look like SVG
-          for f in assets/generated/trophies.svg assets/generated/activity-graph.svg; do
-            grep -qi '<svg' "$f" || { echo "Invalid SVG: $f"; exit 1; }
-          done
+          # Basic sanity: file must look like SVG
+          grep -qi '<svg' assets/generated/activity-graph.svg || { echo "Invalid SVG: assets/generated/activity-graph.svg"; exit 1; }
 
       - name: Commit & push refreshed widgets
         run: |
