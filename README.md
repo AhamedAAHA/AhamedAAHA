@@ -45,7 +45,7 @@
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **Neuroloom** | Family-care command center — 9 Gemma agents on AMD GPUs | Next.js · FastAPI · LangGraph · Postgres · ROCm · vLLM | [Live](https://web-three-sable-48.vercel.app/) · [Repo](https://github.com/AhamedAAHA/neuroloom) |
-| **Aria** | AI hiring OS — voice/CV parse, explainable matching, Kanban | Next.js · Aurora · Cognito · GPT-4o · Speechmatics | [Live](https://aria-zeta-virid.vercel.app) · [Repo](https://github.com/AhamedAAHA/Aria) |
+| **Aria** | AI hiring OS — voice/CV parse, explainable matching, Kanban | Next.js · Aurora · Cognito · GPT-4o · Speechmatics | [Live](https://aria-job-platform.vercel.app) · [Repo](https://github.com/AhamedAAHA/Aria) |
 | **KAgent** | 7-agent shopping swarm for Kapruka life situations | Next.js · Claude · Framer Motion · Zustand | [Live](https://kagent-nine.vercel.app) · [Repo](https://github.com/AhamedAAHA/kagent) |
 | **AdGPT** | Static ads → short-form video in a 2-hour live build | Next.js · OpenAI · Remotion · Supabase | [Live](https://adgpt-nine.vercel.app) · [Repo](https://github.com/AhamedAAHA/AdGPT) |
 | **CyanideX** | Cyber threat intelligence OS with 3D threat globe | Next.js · Three.js · Java · Bright Data | [Live](https://cyanide-x.vercel.app/) · [Repo](https://github.com/AhamedAAHA/CyanideX) |
@@ -61,7 +61,7 @@
 | **Smart Study Companion** | Cursor Buildathon — PDF → flashcards + Tamil voice | [SmartStudyCompanionAAHA](https://github.com/AhamedAAHA/SmartStudyCompanionAAHA) |
 | **Lumora** | Product experiment | [Lumora](https://github.com/AhamedAAHA/Lumora) |
 | **DeeBug** | Debugging / tooling experiment | [DeeBug](https://github.com/AhamedAAHA/DeeBug) |
-| **Portfolio** | Personal site (React · TS · Tailwind · Vite) | [Portfolio](https://github.com/AhamedAAHA/Portfolio) · [Live](https://ahamed-4e0q.onrender.com) |
+| **Portfolio** | Personal site (React · TS · Tailwind · Vite) | [Live](https://ahamed-4e0q.onrender.com) |
 
 </details>
 
@@ -91,9 +91,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
@@ -147,7 +144,3 @@ const ahamed = {
 </div>
 
 </details>
-
-<p align="center">
-  <sub>Visual profile UI inspired by <a href="https://ahamed-4e0q.onrender.com/">ahamed-4e0q.onrender.com</a> · README only — portfolio repo untouched.</sub>
-</p>
