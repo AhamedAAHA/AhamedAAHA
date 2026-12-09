@@ -25,7 +25,7 @@ jobs:
           UA="Mozilla/5.0 (compatible; AhamedAAHA-profile-bot/1.0)"
 
           curl -fsSL -A "$UA" -o assets/generated/activity-graph.svg \
-            "https://github-readme-activity-graph.vercel.app/graph?username=AhamedAAHA&bg_color=061018&color=2dd4bf&line=38bdf8&point=fbbf24&area=true&hide_border=true&custom_title=Contribution%20Activity"
+            "https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AhamedAAHA&bg_color=061018&color=2dd4bf&line=38bdf8&point=fbbf24&area=true&hide_border=true&custom_title=Contribution%20Activity"
 
           # Basic sanity: file must look like SVG
           grep -qi '<svg' assets/generated/activity-graph.svg || { echo "Invalid SVG: assets/generated/activity-graph.svg"; exit 1; }
