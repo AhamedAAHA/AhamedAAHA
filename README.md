@@ -167,8 +167,15 @@ Additional qualification
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhamedAAHA/AhamedAAHA/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/AhamedAAHA/AhamedAAHA/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%" />
+  </picture>
+</p>
+
 <details>
-<summary><b>3D contributions, top languages, and snake</b></summary>
+<summary><b>Animated 3D contributions and top languages</b></summary>
 
 <br/>
 
@@ -184,13 +191,6 @@ Additional qualification
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=AhamedAAHA&amp;layout=compact&amp;langs_count=4&amp;hide=html,css,cython,plpgsql,jupyter%20notebook,shell,powershell&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=5FB56B&amp;text_color=C9D1D9" />
     <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AhamedAAHA&amp;layout=compact&amp;langs_count=4&amp;hide=html,css,cython,plpgsql,jupyter%20notebook,shell,powershell&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=2F6B38&amp;text_color=1F2328" width="48%" alt="Top languages" />
-  </picture>
-
-  <br/><br/>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AhamedAAHA/AhamedAAHA/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/AhamedAAHA/AhamedAAHA/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%" />
   </picture>
 
 </div>
