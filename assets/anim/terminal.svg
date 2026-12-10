@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="684" viewBox="0 0 1100 684" role="img" aria-labelledby="terminal-title terminal-desc">
   <title id="terminal-title">Ahamed AAH — portfolio as code</title>
-  <desc id="terminal-desc">An animated code editor and live profile preview. The code introduces Ahamed AAH, a Year 3 Software Engineering undergraduate at SLIIT building full-stack products and multi-agent AI systems, leading Team Prompt Pirates across hackathons, with 12+ projects shipped, 4+ hackathons, 20+ tools, and open to 2026 software engineering and AI internships.</desc>
+  <desc id="terminal-desc">An animated code editor and live profile preview. The code introduces Ahamed AAH, a Year 3 Software Engineering undergraduate at SLIIT building full-stack products and multi-agent AI systems, leading Team Prompt Pirates across hackathons, with 20 projects shipped, 8 hackathons, 2,849 commits, 16 tools and technologies, and open to 2026 software engineering and AI internships.</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -218,23 +218,23 @@
 
     <g class="rise" style="animation-delay:2.20s">
       <rect x="742" y="306" width="147" height="66" rx="10" fill="#0d1911" stroke="#22392a"/>
-      <text class="sans" x="758" y="336" font-size="20" font-weight="700" fill="#8bd17c">12+</text>
+      <text class="sans" x="758" y="336" font-size="20" font-weight="700" fill="#8bd17c">20</text>
       <text class="sans" x="758" y="354" font-size="9.5" fill="#8fa896">projects shipped</text>
     </g>
     <g class="rise" style="animation-delay:2.32s">
       <rect x="905" y="306" width="147" height="66" rx="10" fill="#0d1911" stroke="#22392a"/>
-      <text class="sans" x="921" y="336" font-size="20" font-weight="700" fill="#8bd17c">4+</text>
+      <text class="sans" x="921" y="336" font-size="20" font-weight="700" fill="#8bd17c">8</text>
       <text class="sans" x="921" y="354" font-size="9.5" fill="#8fa896">hackathons</text>
     </g>
     <g class="rise" style="animation-delay:2.44s">
       <rect x="742" y="382" width="147" height="66" rx="10" fill="#0d1911" stroke="#22392a"/>
-      <text class="sans" x="758" y="412" font-size="20" font-weight="700" fill="#8bd17c">20+</text>
-      <text class="sans" x="758" y="430" font-size="9.5" fill="#8fa896">tools and technologies</text>
+      <text class="sans" x="758" y="412" font-size="20" font-weight="700" fill="#8bd17c">16</text>
+      <text class="sans" x="758" y="430" font-size="9.5" fill="#8fa896">tools &amp; tech</text>
     </g>
     <g class="rise" style="animation-delay:2.56s">
       <rect x="905" y="382" width="147" height="66" rx="10" fill="#0d1911" stroke="#22392a"/>
-      <text class="sans" x="921" y="412" font-size="20" font-weight="700" fill="#8bd17c">Year 3</text>
-      <text class="sans" x="921" y="430" font-size="9" fill="#8fa896">SLIIT Software Engineering</text>
+      <text class="sans" x="921" y="412" font-size="20" font-weight="700" fill="#8bd17c">2,849</text>
+      <text class="sans" x="921" y="430" font-size="9" fill="#8fa896">commits</text>
     </g>
 
     <line x1="742" y1="474" x2="1052" y2="474" stroke="#22392a"/>
