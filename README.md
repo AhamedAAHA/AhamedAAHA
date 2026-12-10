@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://ahamed-4e0q.onrender.com/">
-    <img src="./assets/anim/terminal.svg" alt="Animated code editor with a live preview of Ahamed AAH — Software Engineering Undergraduate at SLIIT, AI Agents &amp; Full-Stack, Colombo, Sri Lanka. Year 3, 20 projects shipped, 8 hackathons, 2,849 commits, 16 tools and tech. Building AI agents and full-stack products, leading Team Prompt Pirates, open to 2026 software engineering and AI internships." width="100%" />
+    <img src="./assets/anim/terminal.svg?v=20261210" alt="Animated code editor with a live preview of Ahamed AAH — Software Engineering Undergraduate at SLIIT, AI Agents &amp; Full-Stack, Colombo, Sri Lanka. Year 3, 20 projects shipped, 8 hackathons, 2,849 commits, 16 tools and tech. Building AI agents and full-stack products, leading Team Prompt Pirates, open to 2026 software engineering and AI internships." width="100%" />
   </a>
 </p>
 
