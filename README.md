@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1200&amp;color=3F8A4A&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Building+AI+agents+%26+full-stack+products;Leading+Team+Prompt+Pirates;Open+to+2026+SWE+%2F+AI+internships" alt="Building AI agents and full-stack products. Leading Team Prompt Pirates. Open to 2026 SWE and AI internships." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1200&amp;color=3F8A4A&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Building+AI+agents+and+full-stack+products.;Leading+Team+Prompt+Pirates.;Open+to+2026+SWE+and+AI+internships." alt="Building AI agents and full-stack products. Leading Team Prompt Pirates. Open to 2026 SWE and AI internships." />
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://ahamed-4e0q.onrender.com/">
-    <img src="./assets/anim/terminal.svg" alt="Animated terminal introducing Ahamed AAH: software engineering undergraduate at SLIIT, focused on AI agents, full-stack and voice AI, open to 2026 internships." width="100%" />
+    <img src="./assets/anim/terminal.svg" alt="Animated code editor with a live preview of Ahamed AAH — Software Engineering Undergraduate at SLIIT, AI Agents &amp; Full-Stack, Colombo, Sri Lanka. Year 3, 12+ projects shipped, 4+ hackathons, 20+ tools and technologies. Building AI agents and full-stack products, leading Team Prompt Pirates, open to 2026 software engineering and AI internships." width="100%" />
   </a>
 </p>
 
