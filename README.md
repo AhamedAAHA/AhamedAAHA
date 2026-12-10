@@ -36,9 +36,7 @@
   about clear architecture, measurable outcomes, and interfaces people can use.
 </p>
 
-<div align="center">
-  <img src="./assets/portfolio-ui/about.svg" alt="About Ahamed AAH — 12+ projects shipped, 4+ hackathons, 20+ tools and technologies, Year 3 SLIIT Software Engineering" width="100%" />
-</div>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/LabLab-Top_17%2F294-3f8a4a?style=for-the-badge" alt="Top 17 of 294 at LabLab Web Data Unlocked" />
