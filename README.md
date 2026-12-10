@@ -111,7 +111,7 @@ Leading a student technology team across local and international hackathons — 
 | 2026 | LabLab Web Data Unlocked Hackathon | Santra AI | Top 17 of 294 |
 | 2026 | Cursor Sri Lanka Buildathon | Smart Study Companion | 7th place — Best Build by ElevenLabs track |
 | 2026 | Kapruka Agent Challenge | KAgent | Built AI life shopping concierge |
-| 2026 | AMD Developer Hackathon ACT II | Neuroloom | Track 3 (Unicorn) |
+
 
 <p align="center"><img src="./assets/portfolio-ui/rule.svg" width="72" height="4" alt="" /></p>
 
